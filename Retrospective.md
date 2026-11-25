@@ -162,7 +162,7 @@ reasonable sign the auth model from Sprint 1 is holding up as the app grows.
 
 These four sprints are written up together because what was planned per week and what
 merged per week came apart. The plan for each is in
-[`docs/iterations/`](https://github.com/PhomMaiWai/TorFinder/tree/main/docs/iterations);
+[`docs/iterations/`](https://github.com/PhomMaiWai/TorFinder/tree/main/docs/project/iterations);
 the dates below are merge dates.
 
 ### Scope
