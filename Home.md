@@ -1,11 +1,5 @@
 # TorFinder Software Design Documents
 
-> TorFinder collects Bangkok government software procurement announcements (TORs) from the official portals, keeps only BMA software work from 2022 on, reads the TOR documents with Gemini on Vertex AI when it is switched on, and matches each TOR to the software companies that could bid on it.
->
-> _This wiki describes the code on the `main` branch of [PhomMaiWai/TorFinder](https://github.com/PhomMaiWai/TorFinder). Where a feature is partial or not built, the page says so. The longer reference docs live in the repository's [`docs/`](https://github.com/PhomMaiWai/TorFinder/tree/main/docs) folder and are linked from each page._
-
-Built at Kasetsart University for **01219346 Collaborative Software Process and Project Management** and **01219325 Software Development Security**.
-
 ## Pages
 
 1. [[Architecture Overview|01-Architecture-Overview]]
