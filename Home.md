@@ -1,4 +1,4 @@
-# TorFinder
+# TorFinder Software Desgin Document
 
 TorFinder finds Thai government software projects for software companies. Bangkok (BMA) agencies announce what they want to buy on several portals, Bangkok e-GP, the national e-GP and the MEA procurement site, and each project is described in a TOR (ขอบเขตของงาน), usually a long Thai PDF. A small company can't check every portal each day and read every document to see whether it qualifies.
 
