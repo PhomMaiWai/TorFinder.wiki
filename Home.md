@@ -1,6 +1,20 @@
 # TorFinder
 
-Find Bangkok government software TORs, see who they fit, and track them from plan to winner.
+TorFinder finds Thai government software projects for software companies. Bangkok (BMA) agencies announce what they want to buy on several portals, Bangkok e-GP, the national e-GP and the MEA procurement site, and each project is described in a TOR (ขอบเขตของงาน), usually a long Thai PDF. A small company can't check every portal each day and read every document to see whether it qualifies.
+
+TorFinder does that work. It imports the announcements, keeps the software ones, merges copies of the same project, reads the PDF with AI, scores each TOR against every company profile, and alerts a company when one fits. Anyone can search the TORs and see how budgets and winners compare; administrators approve companies and keep the data correct.
+
+**Who uses it**
+
+- **The public**: search TORs, open the details and original documents, see market insights.
+- **Software companies**: a matching profile, TORs ranked for them, alerts in the app, by email or LINE.
+- **Administrators**: approve companies, curate and import TORs, review reports, read the audit log.
+
+**Where to start**
+
+- New to the project: [[Overview]], then [[Glossary]] and [[Requirements Status]].
+- Running it on your machine: [[Getting Started]].
+- Changing the code: [[System Architecture]], then [[Data Pipeline]].
 
 ```mermaid
 flowchart LR
