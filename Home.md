@@ -4,17 +4,17 @@ TorFinder finds Thai government software projects for software companies. Bangko
 
 TorFinder does that work. It imports the announcements, keeps the software ones, merges copies of the same project, reads the PDF with AI, scores each TOR against every company profile, and alerts a company when one fits. Anyone can search the TORs and see how budgets and winners compare; administrators approve companies and keep the data correct.
 
-Who uses it
+**Who uses it**
 
-The public: search TORs, open the details and original documents, see market insights.
-Software companies: a matching profile, TORs ranked for them, alerts in the app, by email or LINE.
-Administrators: approve companies, curate and import TORs, review reports, read the audit log.
-Where to start
+- **The public**: search TORs, open the details and original documents, see market insights.
+- **Software companies**: a matching profile, TORs ranked for them, alerts in the app, by email or LINE.
+- **Administrators**: approve companies, curate and import TORs, review reports, read the audit log.
 
-New to the project: Glossary and TOR Lifecycle (09), then Requirements and Roles (10).
-Running it on your machine: Getting Started (07).
-Changing the code: Architecture Overview (01), then Critical Flows and Sequence (02).
+**Where to start**
 
+- New to the project: [[Glossary and TOR Lifecycle|09-Glossary-and-TOR-Lifecycle]], then [[Requirements and Roles|10-Requirements-and-Roles]].
+- Running it on your machine: [[Getting Started|07-Getting-Started]].
+- Changing the code: [[Architecture Overview|01-Architecture-Overview]], then [[Critical Flows and Sequence|02-Critical-Flows-and-Sequence]].
 
 ## Pages
 
